@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>가위바위보</title>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .rps{max-width:520px;margin:20px auto;text-align:center}
+    .choices{display:flex;gap:10px;justify-content:center;margin:16px 0}
+    .choices button{flex:1}
+    .log{min-height:80px;color:#cfe9ff}
+  </style>
+</head>
+<body>
+  <main class="container rps">
+    <h1>봇과 가위바위보</h1>
+    <div class="choices">
+      <button class="btn" data-p="가위">가위</button>
+      <button class="btn" data-p="바위">바위</button>
+      <button class="btn" data-p="보">보</button>
+    </div>
+    <p>당신: <span id="you">-</span> vs 봇: <span id="bot">-</span></p>
+    <h3 id="result">시작해볼까요?</h3>
+    <div class="log" id="log"></div>
+  </main>
+  <audio id="clk" src="../assets/sound/click.wav" preload="auto"></audio>
+  <script src="../js/rps.js"></script>
+</body>
+</html>

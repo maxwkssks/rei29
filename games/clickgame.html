@@ -1,0 +1,30 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>떨어지는 물건 클릭</title>
+  <link rel="stylesheet" href="../style.css"/>
+  <style>
+    .stage{position:relative;height:520px;max-width:680px;margin:16px auto;background:#0d1420;border:1px solid rgba(255,255,255,.1);border-radius:12px;overflow:hidden}
+    .hud{max-width:680px;margin:10px auto;display:flex;justify-content:space-between}
+    .item{position:absolute;top:-40px;padding:8px 12px;background:#1b2740;border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cfe9ff;user-select:none}
+    .bad{background:#3b1a1a;color:#ffd2d2}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>떨어지는 물건 클릭</h1>
+    <div class="hud">
+      <div>점수: <span id="score">0</span></div>
+      <div>남은시간: <span id="time">30</span>s</div>
+      <button class="btn" id="start">시작</button>
+    </div>
+    <div class="stage" id="stage"></div>
+  </main>
+  <audio id="ok" src="../assets/sound/clear.wav" preload="auto"></audio>
+  <audio id="clk" src="../assets/sound/click.wav" preload="auto"></audio>
+  <script src="../js/clickgame.js"></script>
+</body>
+</html>

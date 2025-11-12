@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniFun — 미니게임 허브</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎮 MiniFun — 미니게임 허브</h1>
+    <p>다양한 미니게임을 즐겨보세요!</p>
+  </header>
+
+  <main class="grid">
+    <a href="./games/match.html" class="card">
+      <img src="./assets/img/match.jpg" alt="짝맞추기">
+      <h2>🧩 짝 맞추기</h2>
+      <p>색깔을 맞추어 점수를 획득하세요!</p>
+    </a>
+
+    <a href="./games/rps.html" class="card">
+      <img src="./assets/img/rps.jpg" alt="가위바위보">
+      <h2>✊ 가위바위보</h2>
+      <p>봇과 대결해서 승리하세요!</p>
+    </a>
+
+    <a href="./games/clickgame.html" class="card">
+      <img src="./assets/img/click.jpg" alt="떨어지는 아이템 먹기">
+      <h2>🍎 떨어지는 아이템 먹기</h2>
+      <p>방향키로 아이템을 먹고 점수를 쌓으세요!</p>
+    </a>
+
+    <a href="./games/tetris.html" class="card">
+      <img src="./assets/img/tetris.jpg" alt="테트리스">
+      <h2>🧱 테트리스</h2>
+      <p>스페이스로 빠르게 낙하, C로 블록 보관!</p>
+    </a>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 MiniFun. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <audio id="snd-click" src="assets/sound/click.wav" preload="auto"></audio>
+  <script src="js/main.js"></script>
+</body>
+</html>
